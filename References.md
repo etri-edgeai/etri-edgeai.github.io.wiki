@@ -48,13 +48,23 @@
 - Knowledge Distillation
 - 
 
-### Inference Runtime
-- Offloading
+### Parallel Inference and Runtime Acceleration
+- Neurosurgeon: Collaborative Intelligence Between the Cloud and Mobile Edge
+  - https://dl.acm.org/doi/10.1145/3037697.3037698
+- FrameExit
+  -
 - EarlyExit
+  -
+- AsyMo: Scalable and Efficient Deep-Learning Inference on Asymmetric Mobile CPUs
+  - https://www.msra.cn/wp-content/uploads/2021/03/mobicom21-asymo.pdf
+- Elf: Accelerate High-resolution Mobile Deep Vision with Content-aware Parallel Offloading
+  - https://www.msra.cn/wp-content/uploads/2021/03/mobicom21-elf.pdf
 - TVM
+  - 
 - NIMBLE: Efficiency Compiling Dynamic Neural Networks for Model Inference
   - arxiv.org/pdf/2006.03031.pdf
 - (Intel) OpenVINO
+  -
 
 ### General ML Tools
 - GradCam
