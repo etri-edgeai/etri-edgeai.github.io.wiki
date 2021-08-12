@@ -57,7 +57,8 @@
   - https://www.msra.cn/wp-content/uploads/2021/03/mobicom21-asymo.pdf
 - Elf: Accelerate High-resolution Mobile Deep Vision with Content-aware Parallel Offloading
   - https://www.msra.cn/wp-content/uploads/2021/03/mobicom21-elf.pdf
-- TVM
+- TVM: An Automated End-to-End Optimizing Compiler for Deep Learning
+  - https://www.usenix.org/system/files/osdi18-chen.pdf
 - NIMBLE: Efficiency Compiling Dynamic Neural Networks for Model Inference
   - arxiv.org/pdf/2006.03031.pdf
 - (Intel) OpenVINO
