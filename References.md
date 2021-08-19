@@ -45,8 +45,10 @@
 - P2P Learning 
 
 ### Network Compression
-- Knowledge Distillation
-- 
+#### Multi-Scaling
+- HANT: Hardware-Aware Network Transformation
+#### Knowledge Distillation
+-
 
 ### Parallel Inference and Runtime Acceleration
 - Neurosurgeon: Collaborative Intelligence Between the Cloud and Mobile Edge
