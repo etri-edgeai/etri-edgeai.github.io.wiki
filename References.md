@@ -52,6 +52,11 @@
   - https://arxiv.org/abs/2108.01224
 - HANT: Hardware-Aware Network Transformation
   - https://arxiv.org/abs/2107.10624
+#### Knowledge Distillation
+
+#### Pruning
+
+#### Quantization
 
 
 ### Parallel Inference and Runtime Acceleration
