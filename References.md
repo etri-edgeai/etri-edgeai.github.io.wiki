@@ -46,9 +46,13 @@
 
 ### Network Compression
 #### Multi-Scaling
+- Once-for-All: Train One Network and Specialize it for Efficient Deployment
+  - https://arxiv.org/abs/1908.09791
+- Elastic Architecture Search for Diverse Tasks with Different Resources
+  - https://arxiv.org/abs/2108.01224
 - HANT: Hardware-Aware Network Transformation
-#### Knowledge Distillation
--
+  - https://arxiv.org/abs/2107.10624
+
 
 ### Parallel Inference and Runtime Acceleration
 - Neurosurgeon: Collaborative Intelligence Between the Cloud and Mobile Edge
