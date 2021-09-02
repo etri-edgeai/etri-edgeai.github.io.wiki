@@ -2,11 +2,13 @@
 <h2> 능동적 즉시 대응 및 빠른 학습이 가능한 적응형 경량 엣지 연동분석 기술개발 </h2>
 </center>
 
-### Data Augmentation
-##### Survey
+## Data Augmentation
+
+#### Survey
 - A survey on Image Data Augmentation for Deep Learning
   - https://journalofbigdata.springeropen.com/articles/10.1186/s40537-019-0197-0
-##### SOTA Regularizers 
+
+#### SOTA Regularizers 
 - CutOut
   - https://arxiv.org/pdf/1708.04552.pdf
 - Mixup
@@ -21,12 +23,16 @@
   - https://github.com/Shaoli-Huang/SnapMix
 - Smoothmix: a simple yet effective data augmentation to train robust classifiers
   - https://openaccess.thecvf.com/content_CVPRW_2020/papers/w45/Lee_SmoothMix_A_Simple_Yet_Effective_Data_Augmentation_to_Train_Robust_CVPRW_2020_paper.pdf  
-##### Application Specific DA
+
+#### Application Specific DA
 - DataMix: Efficient Privacy-Preserving Edge-Cloud Inference
-  -
+  - paper
+  - code
 - FedMix:
-  -
-##### Libraries
+  - paper
+  - code
+
+#### Libraries
 - Albumentations
   - https://github.com/albumentations-team/albumentations
 - AugLy (Facebook Augmentation Library)
