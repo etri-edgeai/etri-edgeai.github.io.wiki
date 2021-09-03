@@ -38,7 +38,7 @@
 - AugLy (Facebook Augmentation Library)
   - https://github.com/facebookresearch/AugLy
 
-### Neural Architecture Search
+## Neural Architecture Search
 - MobileDets: Searching for Object Detection Architectures for Mobile Accelerators
   - https://arxiv.org/pdf/2004.14525.pdf
 - LightTrack: Finding Lightweight Neural Networks for Object Tracking via One-Shot Architecture Search
@@ -48,17 +48,18 @@
 - BNAS:An Efficient Neural Architecture Search Approach Using Broad Scalable Architecture
   - https://arxiv.org/pdf/2001.06679.pdf 
 
-### Vehicle Re-Identification
+## Vehicle Re-Identification
 - (Cybercore AI) A Strong Baseline for Vehicle Re-Identification
 - (Alibaba) An Expirical Study of Vehicle Re-Identification on the AI City Challenge
 - (KAIST) Meta Batch-Instance Normalization for Generalizable Person Re-Identification
 
-### Distributed (Federated) Learning
+## Distributed (Federated) Learning
 - Class Imbalance
 - Augmentation for Federated Learning
 - P2P Learning 
 
-### Network Compression
+## Network Compression
+
 #### Multi-Scaling
 - Once-for-All: Train One Network and Specialize it for Efficient Deployment
   - https://arxiv.org/abs/1908.09791
@@ -66,14 +67,15 @@
   - https://arxiv.org/abs/2108.01224
 - HANT: Hardware-Aware Network Transformation
   - https://arxiv.org/abs/2107.10624
-#### Knowledge Distillation
 
-#### Pruning
+### Knowledge Distillation
 
-#### Quantization
+### Pruning
+
+### Quantization
 
 
-### Parallel Inference and Runtime Acceleration
+## Parallel Inference and Runtime Acceleration
 - Neurosurgeon: Collaborative Intelligence Between the Cloud and Mobile Edge
   - https://dl.acm.org/doi/10.1145/3037697.3037698
 - FrameExit
@@ -88,17 +90,17 @@
   - arxiv.org/pdf/2006.03031.pdf
 - (Intel) OpenVINO
 
-### General ML Tools
+## General ML Tools
 - GradCam
 - 
 
-### Edge Copmputing
+## Edge Copmputing
 - AI Microservice Architecture
 - Kubernetes
 - Docker 
 - Device
 
-### ML Platform/Pipeline
+## ML Platform/Pipeline
 - KubeFlow:
 - Weights & Biases: https://wandb.ai/site
 - Uber Michelangelo:
