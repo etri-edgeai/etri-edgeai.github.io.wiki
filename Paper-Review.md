@@ -5,7 +5,7 @@
 
 ## Model Compression & Multi-Scaling
 
-## Runtime (Computation Graph Optimization, Early Exit)
+## Runtime (Computation Graph Optimization, Early Exiting, ...)
 
 ## Collaborative Inference
 
@@ -15,7 +15,7 @@
 
 ## Learning Theory
 
-## Training (Contrastive Learning, Self-Learning)
+## Training (Contrastive Learning, Self-Learning, ...)
 
 ## ML Pipeline for Edge.AI
 
