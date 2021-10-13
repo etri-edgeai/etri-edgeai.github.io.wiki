@@ -5,7 +5,7 @@
 
 ## Model Compression & Multi-Scaling
 
-## Runtime
+## Runtime (Computation Graph Optimization, Early Exit)
 
 ## Collaborative Inference
 
