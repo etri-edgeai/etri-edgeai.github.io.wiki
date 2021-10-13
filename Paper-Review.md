@@ -1,5 +1,5 @@
 # Paper Review on Edge.AI
-## Architecture Search for Edge.AI
+## Architecture Search
 
 ## Model Compression & Multi-Scaling
 
