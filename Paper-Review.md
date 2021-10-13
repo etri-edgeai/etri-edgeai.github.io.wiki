@@ -11,11 +11,10 @@
 
 ## Federated Learning
 
-## Optimization
-
 ## Learning Theory
 
 ## Training (Contrastive Learning, Self-Learning, ...)
+
 
 ## ML Pipeline for Edge.AI
 
