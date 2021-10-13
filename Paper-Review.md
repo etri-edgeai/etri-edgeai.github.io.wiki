@@ -1,5 +1,5 @@
 # Paper Review on Edge.AI
-## Architecture Search
+## Lightweight Architecture Search
 
 ## Model Compression & Multi-Scaling
 
