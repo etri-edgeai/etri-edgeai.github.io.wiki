@@ -5,7 +5,9 @@
 
 ## Inference, Runtime
 
-## Training (Optimizer, Contrastive Learning, ...)
+## Federated Learning
+
+## 
 
 ## Data Augmentation / Regularization for Edge.AI
 
@@ -22,3 +24,5 @@
 ## Learning Theory
 
 ## Data Augmentation / Regularization
+
+## Training (Optimizer, Contrastive Learning, ...)
