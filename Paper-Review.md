@@ -3,7 +3,9 @@
 
 ## Model Compression & Multi-Scaling
 
-## Inference, Runtime
+## Runtime
+
+## Collaborative Inference
 
 ## Federated Learning
 
