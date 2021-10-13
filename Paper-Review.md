@@ -9,6 +9,8 @@ wefwefwef
 
 ## Model Compression & Multi-Scaling
 
+### (2020.7) 
+
 # Runtime & Inference
 
 ## Early Exiting
@@ -30,6 +32,8 @@ wefwefwef
 # Infrastructure
 
 ## ML Pipeline
+
+## Edge Copmputing
 
 # Service / Application
 ## Vehicle Re-Identification
