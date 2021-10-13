@@ -15,10 +15,9 @@
 
 ## Training (Contrastive Learning, Self-Learning, ...)
 
+## ML Pipeline & Infra
 
-## ML Pipeline for Edge.AI
-
-## Data Augmentation / Regularization for Edge.AI
+## Data Augmentation / Regularization
 
 ## Implementation & Tools
 
