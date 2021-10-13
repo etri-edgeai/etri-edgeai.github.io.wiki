@@ -1,38 +1,36 @@
-# Paper Review on Edge.AI
+# Lightweight Architecture
 
-## Lightweight Architecture
-
-### Architecture Search
+## Architecture Search
 
 wefwefwe
 wefwefwef
 
-### New Architecture & Layer
+## New Architecture & Layer
 
-### Model Compression & Multi-Scaling
+## Model Compression & Multi-Scaling
 
-## Runtime & Inference
+# Runtime & Inference
 
-### Early Exiting
+## Early Exiting
 
-### Dynamic Neural Networks
+## Dynamic Neural Networks
 
-### Collaborative Inference
+## Collaborative Inference
 
-## Model Learning
+# Model Learning
 
-### Training (Contrastive Learning, Self-Learning, ...)
+## Training (Contrastive Learning, Self-Learning, ...)
 
-### Federated Learning
+## Federated Learning
 
-### Knowledge Distillation
+## Knowledge Distillation
 
-### Data Augmentation / Regularization
+## Data Augmentation / Regularization
 
-## Infrastructure
+# Infrastructure
 
-### ML Pipeline
+## ML Pipeline
 
-## Service / Application
-### Vehicle Re-Identification
+# Service / Application
+## Vehicle Re-Identification
 1. OOOO
