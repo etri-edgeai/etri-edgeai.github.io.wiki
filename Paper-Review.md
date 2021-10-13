@@ -9,6 +9,7 @@
 
 ## Training Methods
 
+## Data Augmentation / Regularization for Edge.AI
 
 ## Service / Application
 ### Vehicle Re-Identification
