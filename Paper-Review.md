@@ -1,7 +1,7 @@
 # Paper Review on Edge.AI
 ## Lightweight Architecture Search
 
-## New Architecture
+## New Architecture & Layer
 
 ## Model Compression & Multi-Scaling
 
