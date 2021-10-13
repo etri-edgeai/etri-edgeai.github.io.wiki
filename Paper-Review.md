@@ -5,7 +5,7 @@
 
 ## Inference Runtime
 
-## Training
+## Training (Optimizer / Contrastive Learning / ...)
 
 ## Data Augmentation / Regularization for Edge.AI
 
