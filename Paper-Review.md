@@ -1,5 +1,5 @@
 # Paper Review on Edge.AI
-## Lightweight Architecture Search
+## Architecture Search for Edge.AI
 
 ## Model Compression & Multi-Scaling
 
@@ -7,7 +7,7 @@
 
 ## Federated Learning
 
-## 
+## ML Pipeline for Edge.AI
 
 ## Data Augmentation / Regularization for Edge.AI
 
