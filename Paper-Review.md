@@ -1,5 +1,5 @@
 # Paper Review on Edge.AI
-## Lightweight Architecture Search
+## Architecture Search
 
 ## New Architecture & Layer
 
