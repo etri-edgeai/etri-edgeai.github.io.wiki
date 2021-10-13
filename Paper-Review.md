@@ -9,6 +9,8 @@
 
 ## Federated Learning
 
+## Training (Optimizer, Contrastive Learning, ...)
+
 ## ML Pipeline for Edge.AI
 
 ## Data Augmentation / Regularization for Edge.AI
@@ -18,13 +20,3 @@
 ## Service / Application
 ### Vehicle Re-Identification
 1. OOOO
-
-# Paper Review on Deep Learning
-
-## Architecture
-
-## Learning Theory
-
-## Data Augmentation / Regularization
-
-## Training (Optimizer, Contrastive Learning, ...)
