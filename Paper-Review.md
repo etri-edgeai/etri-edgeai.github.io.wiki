@@ -15,9 +15,9 @@
 
 ## Training (Contrastive Learning, Self-Learning, ...)
 
-## ML Pipeline & Infra
-
 ## Data Augmentation / Regularization
+
+## ML Pipeline & Infra
 
 ## Implementation & Tools
 
