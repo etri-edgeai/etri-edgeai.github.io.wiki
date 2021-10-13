@@ -38,3 +38,5 @@ wefwefwef
 # Service / Application
 ## Vehicle Re-Identification
 1. OOOO
+
+## Event Detection
