@@ -21,9 +21,9 @@ wefwefwef
 
 ## Model Learning
 
-### Federated Learning
-
 ### Training (Contrastive Learning, Self-Learning, ...)
+
+### Federated Learning
 
 ### Data Augmentation / Regularization
 
