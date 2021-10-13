@@ -9,7 +9,7 @@
 
 ## Data Augmentation / Regularization for Edge.AI
 
-## Implementation
+## Implementation & Tools
 
 ## Service / Application
 ### Vehicle Re-Identification
