@@ -25,6 +25,8 @@ wefwefwef
 
 ### Federated Learning
 
+### Knowledge Distillation
+
 ### Data Augmentation / Regularization
 
 ## Infrastructure
