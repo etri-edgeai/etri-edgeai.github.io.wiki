@@ -1,25 +1,32 @@
 # Paper Review on Edge.AI
-## Architecture Search
 
-## New Architecture & Layer
+## Lightweight Architecture
 
-## Model Compression & Multi-Scaling
+### Architecture Search
 
-## Runtime (Computation Graph Optimization, Early Exiting, ...)
+### New Architecture & Layer
 
-## Collaborative Inference
+### Model Compression & Multi-Scaling
 
-## Federated Learning
+## Runtime & Inference
 
-## Learning Theory
+### Early Exiting
 
-## Training (Contrastive Learning, Self-Learning, ...)
+### Dynamic Neural Networks
 
-## Data Augmentation / Regularization
+### Collaborative Inference
 
-## ML Pipeline & Infra
+## Model Learning
 
-## Implementation & Tools
+### Federated Learning
+
+### Training (Contrastive Learning, Self-Learning, ...)
+
+### Data Augmentation / Regularization
+
+## Infrastructure
+
+### ML Pipeline
 
 ## Service / Application
 ### Vehicle Re-Identification
