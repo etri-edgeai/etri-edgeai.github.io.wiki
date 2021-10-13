@@ -1,9 +1,7 @@
 # Paper Review on Edge.AI
 ## Lightweight Architecture Search
 
-## Model Compression
-
-## Multi-Scaling
+## Model Compression & Multi-Scaling
 
 ## Inference Runtime
 
@@ -14,8 +12,6 @@
 ## Service / Application
 ### Vehicle Re-Identification
 1. OOOO
-
-
 
 # Paper Review on Deep Learning
 
