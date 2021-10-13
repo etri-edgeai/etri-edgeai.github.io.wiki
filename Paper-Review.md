@@ -3,11 +3,13 @@
 
 ## Model Compression & Multi-Scaling
 
-## Inference Runtime
+## Inference, Runtime
 
 ## Training (Optimizer, Contrastive Learning, ...)
 
 ## Data Augmentation / Regularization for Edge.AI
+
+## Implementation
 
 ## Service / Application
 ### Vehicle Re-Identification
