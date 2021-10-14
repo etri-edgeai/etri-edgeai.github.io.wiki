@@ -20,7 +20,7 @@ wefwefwef
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img3.png?raw=true)
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img4.png?raw=true)
 > * Experiment
-> <br> * 실험결과, 우수한 성능을 보임.
+> <br> - 실험결과, 우수한 성능을 보임.
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img5.png?raw=true)
 > * Take-home Message
 > <br> . Neuron, Channel에 대한 분석에서 layer 레벨 토폴로지에 대한 분석으로 확장해가는 것은 어떨지?
