@@ -4,10 +4,6 @@
 
 ## Model Compression & Multi-Scaling
 
-### (2021.7) - "HANT: Hardware-Aware Network Transformation"
-
-
-
 # Runtime & Inference
 
 ## Early Exiting
