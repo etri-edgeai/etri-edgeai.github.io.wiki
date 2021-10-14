@@ -14,6 +14,7 @@ wefwefwef
 > * Motivation: Concat-type의 skip connections이 갖는 topology는 gradient propgation과 관련이 높으므로, 이를 바탕으로 모델의 아키텍쳐를 분석하여 해당 모델의 prediction 성능을 예측하고자 함.
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img1.png?raw=true)
 > * Methodology
+Cell Density 및 Mass 개념을 정의하여 모델의 prediction 성능을 예측하는데 도구로 사용함.
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img2.png?raw=true)
 
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img3.png?raw=true)
