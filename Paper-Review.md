@@ -37,6 +37,11 @@ wefwefwef
 
 ## Early Exiting
 
+### (2016.12, ICPR) BranchyNet: Fast inference via early exiting from deep neural networks
+
+### (2020,05, ICASSP) Differentiable Branching In Deep Networks for Fast Inference
+
+
 ## Dynamic Neural Networks
 
 ## Collaborative Inference
