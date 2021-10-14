@@ -12,6 +12,7 @@ wefwefwef
 ### (2021.7, CVPR) How does topology influence gradient propagation and model performance of deep networks with DenseNet-type skip connections?
 
 #### ㅌㅌㅌ
+테스트
 
 ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img1.png?raw=true)
 
