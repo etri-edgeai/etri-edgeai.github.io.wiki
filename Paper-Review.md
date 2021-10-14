@@ -45,14 +45,26 @@ wefwefwef
 
 
 > * Experiment
-> <br> -실험결과: LeNet, AlexNet기반으로 MNIST을 사용했을때 정확도와 추론속도가 증가한것을 확인
+> <br> - 실험결과: LeNet, AlexNet기반으로 MNIST을 사용했을때 정확도와 추론속도가 증가한것을 확인
 
 
 
 ### (2020,05, ICASSP) Differentiable Branching In Deep Networks for Fast Inference
 > * Authors: Simone Scardapane, Danilo Comminiello, Michele Scarpiniti, Enzo Baccarelli, Aurelio Uncini
-> * Motivation:
+> * Motivation: BranchyNet과 같이 기존의 인공신경망에 추가적으로 장착하는 Multiple Auxiliary Classifiers을 개선하고자 함. 기존의 Early Exiting 전략은 찾기 어려운데, 수동적인 Fine-tuning과 조율이 필요 하기 때문이다. 이러한 추가적인 작업을 미분 가능한 Soft Approach로 해결하고자 함.
 
+> * Methodology: 기존의 Early Exit하는 방식을 바꾸어 Soft, Differentiable Approximation을 사용해서 최적의 Early Exiting하는 전략을 최적화 공식으로 바꿈. 추가적으로 최적의 계산량vs 성능을 regularization approach로 접근하는 방식을 제안함.
+
+>* Experiment
+> <br> - 실험결과:
+
+### (2021,02, HotMobile) It's always personal: Using Early Exits for Efficient On-Device CNN Personalisation
+> * Authors: Ilias Leontiadis, Stefanos Laskaridis, Stylianos I. Venieris, Nicholas D. Lane
+> * Motivation: 이기종 엣지 기기에 On-device Machine Learning의 현실이 다가오고 있지만, 현실의 인공신경망 모델들은 주로 대형 GPU 클러스터 상에서 훈련 되어 있기 때문에 모델의 크기가 처리량 및 처리소모 에너지가 부담스럽다. 특정한 상황에서는 작고, 데이터에 특화된 모델들이 더 적절하다는 분석이 나옴.
+> * Methodology: PersephonEE라는 프레임워크를 소개. PersephonEE는 모델을 입력 받아서 Early Exit을 부착 시키고 훈련함. 추가적으로 프레임워크에 등록된 엣지 기기의 성능, 부하, 전력을 분석해서 적절한 모델의 출구 전략을 구상. 추가적으로 개인 데이터에 대한 훈련을 통해서 정확도가 떨어지는것을 방지
+>* Experiment
+> <br> - 실험결과: PersEPhonEE를 통해 모델의 정확도가 특화된 데이터에 대해서 16%의 상승을 보이고, 훈련 cost를 2.2배, 추론 속도를 2~3배 줄인것을 확인함 
+  
 ## Dynamic Neural Networks
 
 ## Collaborative Inference
