@@ -40,12 +40,22 @@ wefwefwef
 ### (2016.12, ICPR) BranchyNet: Fast inference via early exiting from deep neural networks
 > * Authors: Surat Teerapittayanon, Bradley McDanel, H.T. Kung
 > * Motivation: 심층 인공신경망은 깊어짐에 따라 정확도가 올라가지만, 마찬가지로 처리하는데 필요한 추론시간과 에너지 소모가 늘어남. 이에따라 신경망들의 증가속도에 엣지 기기들이 Real-time Inference, Energy Sensitive Task들의 조건을 만족시키지 못하고 있음. 이 논문에서는 인공신경망의 전부가 아닌 Early Layer의 Features를 바탕으로 Classification 결과 내기에 충분하다고 함.
-
-
+>
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/a6913298fb71e318b4b6d27fd88e8b317173acf6/images/wiki/review/runtime_and_inference/early_exiting/branchynet/img1.PNG"  width="400" />
+>
 > * Methodology: Neural Network를 설계 할때 Early Layer안에 들어 있었던 Feature들을 side branch classifier를 사용해서 쉬운 데이터에 대해서는 Early Exit을 통해 종료 시키고, 어려운 데이터에 대해서는 기존의 인공신경망의 추론을 사용함.
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/a6913298fb71e318b4b6d27fd88e8b317173acf6/images/wiki/review/runtime_and_inference/early_exiting/branchynet/img2.PNG"  width="400"/> 
+>
+> <br>
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/a6913298fb71e318b4b6d27fd88e8b317173acf6/images/wiki/review/runtime_and_inference/early_exiting/branchynet/img3.PNG"  width="400"/>
+>
+> * Experiment <br> - 실험결과: LeNet, AlexNet기반으로 MNIST을 사용했을때 정확도와 추론속도가 증가한것을 확인함. <br>
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/a6913298fb71e318b4b6d27fd88e8b317173acf6/images/wiki/review/runtime_and_inference/early_exiting/branchynet/img4.PNG"  width="400"/>
+> <br> 
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/a6913298fb71e318b4b6d27fd88e8b317173acf6/images/wiki/review/runtime_and_inference/early_exiting/branchynet/img5.PNG"  width="800"/>
+> <br> 
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/a6913298fb71e318b4b6d27fd88e8b317173acf6/images/wiki/review/runtime_and_inference/early_exiting/branchynet/img6.PNG"  width="400"/>
 
-> * Experiment
-> <br> - 실험결과: LeNet, AlexNet기반으로 MNIST을 사용했을때 정확도와 추론속도가 증가한것을 확인함.
 
 ### (2020,05, ICASSP) Differentiable Branching In Deep Networks for Fast Inference
 > * Authors: Simone Scardapane, Danilo Comminiello, Michele Scarpiniti, Enzo Baccarelli, Aurelio Uncini
@@ -60,9 +70,8 @@ wefwefwef
 > * Authors: Ilias Leontiadis, Stefanos Laskaridis, Stylianos I. Venieris, Nicholas D. Lane
 > * Motivation: 이기종 엣지 기기에 On-device Machine Learning의 현실이 다가오고 있지만, 현실의 인공신경망 모델들은 주로 대형 GPU 클러스터 상에서 훈련 되어 있기 때문에 모델의 크기가 처리량 및 처리소모 에너지가 부담스럽다. 특정한 상황에서는 작고, 데이터에 특화된 모델들이 더 적절하다는 분석이 나옴.
 > * Methodology: PersephonEE라는 프레임워크를 소개. PersephonEE는 모델을 입력 받아서 Early Exit을 부착 시키고 훈련함. 추가적으로 프레임워크에 등록된 엣지 기기의 성능, 부하, 전력을 분석해서 적절한 모델의 출구 전략을 구상. 추가적으로 개인 데이터에 대한 훈련을 통해서 정확도가 떨어지는것을 방지
->* Experiment
-> <br> - 실험결과: PersEPhonEE를 통해 모델의 정확도가 특화된 데이터에 대해서 16%의 상승을 보이고, 훈련 cost를 2.2배, 추론 속도를 2~3배 줄인것을 확인함 
-  
+> * Experiment <br> - 실험결과: PersEPhonEE를 통해 모델의 정확도가 특화된 데이터에 대해서 16%의 상승을 보이고, 훈련 cost를 2.2배, 추론 속도를 2~3배 줄인것을 확인함 
+ ***
 ## Dynamic Neural Networks
 
 ## Collaborative Inference
