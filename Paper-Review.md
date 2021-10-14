@@ -38,9 +38,17 @@ wefwefwef
 ## Early Exiting
 
 ### (2016.12, ICPR) BranchyNet: Fast inference via early exiting from deep neural networks
+> * Authors: Surat Teerapittayanon, Bradley McDanel, H.T. Kung
+> * Motivation: 심층 인공신경망은 깊어짐에 따라 정확도가 올라가지만 같이 올라가는 처리량 때문에 추론시간과 에너지 소모시간이 늘어나게 된다. 이러한 인공신경망들이 늘어남에 따라 Real-time Inference이라든지, Energy Sensitive Task들의 조건을 만족 시켜주지 못하는 경우도 생기고 있다. 하지만 이 논문에서는 인공신경망의 Early Layers에서 학습된 Features만 가지고도 Classification 하는데 있어서 충분한 정보를 가지고 있다는것을 찾았다.
+
+> * Methodology: Neural Network를 설계 할때 Early Layer안에 들어 있었던 Feature들을 side branch classifier를 사용해서 쉬운 데이터에 대해서는 Early Exit을 통해 종료 시키고, 어려운 데이터에 대해서는 기존의 인공신경망의 추론을 사용해서 최대한 정확히 데이터를 파악 하고자 한다
+
+> * Experiment
+> <br> -실험결과: 
 
 ### (2020,05, ICASSP) Differentiable Branching In Deep Networks for Fast Inference
-
+> * Authors: Simone Scardapane, Danilo Comminiello, Michele Scarpiniti, Enzo Baccarelli, Aurelio Uncini
+> * Motivation:
 
 ## Dynamic Neural Networks
 
