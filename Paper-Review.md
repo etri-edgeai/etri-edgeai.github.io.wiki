@@ -80,8 +80,6 @@ wefwefwef
 > * Take-home Message
 > <br> - 기 훈련된 모델에 Early Exiting Classifier를 적용 시킬수 있을까?
 
-
-
 ### (2021,02, HotMobile) It's always personal: Using Early Exits for Efficient On-Device CNN Personalisation
 > * Authors: Ilias Leontiadis, Stefanos Laskaridis, Stylianos I. Venieris, Nicholas D. Lane
 >
@@ -91,9 +89,11 @@ https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9e5c9d8396d21f84908469
 >
 > <img src="
 https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9e5c9d8396d21f849084693bec706052e3cc7242/images/wiki/review/runtime_and_inference/early_exiting/persephone/img1.PNG"  width="400"/>
-
+>
 > * Methodology: PersephonEE라는 프레임워크를 소개. PersephonEE는 모델을 입력 받아서 Early Exit을 부착 시키고 훈련함. 추가적으로 프레임워크에 등록된 엣지 기기의 성능, 부하, 전력을 분석해서 적절한 모델의 출구 전략을 구상. 추가적으로 개인 데이터에 대한 훈련을 통해서 정확도가 떨어지는것을 방지
-> * Experiment <br> - 실험결과: PersEPhonEE를 통해 모델의 정확도가 특화된 데이터에 대해서 16%의 상승을 보이고, 훈련 cost를 2.2배, 추론 속도를 2~3배 줄인것을 확인함 
+>
+> * Experiment <br> - 실험결과: PersEPhonEE를 통해 모델의 정확도가 특화된 데이터에 대해서 16%의 상승을 보이고, 훈련 cost를 2.2배, 추론 속도를 2~3배 줄인것을 확인함
+> 
 > <img src="
 https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9e5c9d8396d21f849084693bec706052e3cc7242/images/wiki/review/runtime_and_inference/early_exiting/persephone/img3.PNG"  width="400"/>
 >
