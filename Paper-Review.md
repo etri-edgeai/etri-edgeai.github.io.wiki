@@ -41,13 +41,11 @@ wefwefwef
 > * Authors: Surat Teerapittayanon, Bradley McDanel, H.T. Kung
 > * Motivation: 심층 인공신경망은 깊어짐에 따라 정확도가 올라가지만, 마찬가지로 처리하는데 필요한 추론시간과 에너지 소모가 늘어남. 이에따라 신경망들의 증가속도에 엣지 기기들이 Real-time Inference, Energy Sensitive Task들의 조건을 만족시키지 못하고 있음. 이 논문에서는 인공신경망의 전부가 아닌 Early Layer의 Features를 바탕으로 Classification 결과 내기에 충분하다고 함.
 
-> * Methodology: Neural Network를 설계 할때 Early Layer안에 들어 있었던 Feature들을 side branch classifier를 사용해서 쉬운 데이터에 대해서는 Early Exit을 통해 종료 시키고, 어려운 데이터에 대해서는 기존의 인공신경망의 추론을 사용함.
 
+> * Methodology: Neural Network를 설계 할때 Early Layer안에 들어 있었던 Feature들을 side branch classifier를 사용해서 쉬운 데이터에 대해서는 Early Exit을 통해 종료 시키고, 어려운 데이터에 대해서는 기존의 인공신경망의 추론을 사용함.
 
 > * Experiment
 > <br> - 실험결과: LeNet, AlexNet기반으로 MNIST을 사용했을때 정확도와 추론속도가 증가한것을 확인함.
-
-
 
 ### (2020,05, ICASSP) Differentiable Branching In Deep Networks for Fast Inference
 > * Authors: Simone Scardapane, Danilo Comminiello, Michele Scarpiniti, Enzo Baccarelli, Aurelio Uncini
