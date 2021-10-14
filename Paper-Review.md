@@ -9,6 +9,10 @@ wefwefwef
 
 ## Model Compression & Multi-Scaling
 
+### (2021.7, CVPR) 
+
+![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img1.png?raw=true)
+
 ### (2021.7) - "HANT: Hardware-Aware Network Transformation"
 
 
