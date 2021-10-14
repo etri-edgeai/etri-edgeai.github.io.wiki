@@ -60,11 +60,21 @@ wefwefwef
 ### (2020,05, ICASSP) Differentiable Branching In Deep Networks for Fast Inference
 > * Authors: Simone Scardapane, Danilo Comminiello, Michele Scarpiniti, Enzo Baccarelli, Aurelio Uncini
 > * Motivation: BranchyNet과 같이 기존의 인공신경망에 추가적으로 장착하는 Multiple Auxiliary Classifiers을 개선하고자 함. 기존의 Early Exiting 전략은 찾기 어려운데, 수동적인 Fine-tuning과 조율이 필요 하기 때문이다. 이러한 추가적인 작업을 미분 가능한 Soft Approach로 해결하고자 함.
-
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9972f50f126e4b100647d3db0b453505a2111c8a/images/wiki/review/runtime_and_inference/early_exiting/diff_branching/img2.PNG"  width="800"/>
+>
 > * Methodology: 기존의 Early Exit하는 방식을 바꾸어 Soft, Differentiable Approximation을 사용해서 최적의 Early Exiting하는 전략을 최적화 공식으로 바꿈. 추가적으로 최적의 계산량vs 성능을 regularization approach로 접근하는 방식을 제안함.
-
->* Experiment
+> 
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9972f50f126e4b100647d3db0b453505a2111c8a/images/wiki/review/runtime_and_inference/early_exiting/diff_branching/img1.PNG"  width="400"/>
+> 
+> * Experiment
 > <br> - 실험결과:
+>
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9972f50f126e4b100647d3db0b453505a2111c8a/images/wiki/review/runtime_and_inference/early_exiting/diff_branching/img3.PNG"  width="800"/>
+> 
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9972f50f126e4b100647d3db0b453505a2111c8a/images/wiki/review/runtime_and_inference/early_exiting/diff_branching/img4.PNG"  width="800"/>
+> <br>
+> <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9972f50f126e4b100647d3db0b453505a2111c8a/images/wiki/review/runtime_and_inference/early_exiting/diff_branching/img5.PNG"  width="400"/>
+
 
 ### (2021,02, HotMobile) It's always personal: Using Early Exits for Efficient On-Device CNN Personalisation
 > * Authors: Ilias Leontiadis, Stefanos Laskaridis, Stylianos I. Venieris, Nicholas D. Lane
