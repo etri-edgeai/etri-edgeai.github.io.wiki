@@ -2,11 +2,6 @@
 
 ## Architecture Search
 
-wefwefwe
-wefwefwef
-
-## New Architecture & Layer
-
 ## Model Compression & Multi-Scaling
 
 ### (2021.7) - "HANT: Hardware-Aware Network Transformation"
@@ -17,17 +12,7 @@ wefwefwef
 
 ## Early Exiting
 
-## Dynamic Neural Networks
-
-## Collaborative Inference
-
 # Model Learning
-
-## Training (Contrastive Learning, Self-Learning, ...)
-
-## Federated Learning
-
-## Knowledge Distillation
 
 ## Data Augmentation / Regularization
 
