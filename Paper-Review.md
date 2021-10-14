@@ -16,6 +16,7 @@ wefwefwef
 > * Methodology
 <br> Cell Density 및 Mass 개념을 정의하여 모델의 prediction 성능을 예측하는데 도구로 사용함.
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img2.png?raw=true)
+<br>
 <br> MLP에 대한 분석에서 CNN 및 ResNet-Style Network로 분석을 확장
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img3.png?raw=true)
 
@@ -26,7 +27,7 @@ wefwefwef
 > ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/lightweight_architecture/model_compression_multi_scaling/how_does_topology_influence/img5.png?raw=true)
 
 > * Take-home Message
-<br>
+<br> Neuron, Channel에 대한 분석에서 layer 레벨 토폴로지에 대한 분석으로 확장해가는 것은 어떨지?
 
 
 ***
