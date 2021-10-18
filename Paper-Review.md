@@ -117,11 +117,25 @@ https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9e5c9d8396d21f84908469
 
 ## Data Augmentation / Regularization
 
+### (2017.11 Arxiv) Improved Regularization of Convolutional Neural Networks with Cutout
+> * Authors: Terrance DeVries, Graham W. Taylor
+> * Motivation: Object Occlusions을 직면할 경우에 대비하여 모델을 더 잘 준비하고, 모델은 의사결정을 할 때 이미지 컨텍스트를 더 많이 고려하는 방법을 배우도록 함.
+> * Methodology
+> <br> - 데이터의 일부분을 무작위로 가리는 방식의 데이터 증강 기법.
+> ![Cutout applied to images from the CIFAR-10 dataset](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/cutout1.png)
+> <br> - Cutout의 초기 버전은 activated features에서 가장 큰 값 가지는 영역 부분을 0으로 만드는 방식을 사용하였으나, 임의 영역을 0으로 만들어도 성능에 큰 차이가 없어서 간단한 구현을 위해 고정된 크기의 영역을 지우는 방식으로 수정함.
+> * Experiment
+> ![](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/cutout2.png)
+> <br> - 데이터의 크기와 종류에 따라 최적의 마스크를 찾아야 함. 한 예로, CIFAR-10 데이터셋(32 × 32)에 대해서는 16 × 16 크기의 마스크를 사용했을 경우 가장 높은 성능 향상을 보이며, CIFAR-100 데이터셋(32 × 32)에 대해서는 8 × 8 크기의 마스크를 사용한 경우 가장 높은 성능 향상을 보임.
+> * Take-home Message
+> <br> - 구현이 용이하고 적은 계산량이 요구되므로 활용 가능성이 높아 보임.
+> <br> - 데이터의 일부분을 가릴 때 0의 값 채우는 것과 임의의 값으로 채우는 것 중 어느 것이 더 효과적 일까?
+
 # Infrastructure
 
 ## ML Pipeline
 
-## Edge Copmputing
+## Edge Computing
 
 # Service / Application
 ## Vehicle Re-Identification
