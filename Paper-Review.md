@@ -131,6 +131,69 @@ https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9e5c9d8396d21f84908469
 > <br> - 구현이 용이하고 적은 계산량이 요구되므로 활용 가능성이 높아 보임.
 > <br> - 데이터의 일부분을 가릴 때 0의 값 채우는 것과 임의의 값으로 채우는 것 중 어느 것이 더 효과적 일까?
 
+### (2020.04 AAAI) Random Erasing Data Augmentation
+> * Authors: Zhun Zhong, Liang Zheng , Guoliang Kang, Shaozi Li , Yi Yang
+> * Motivation: Object Occlusions을 직면할 경우에 대비하여 모델을 더 잘 준비하고, 모델의 일반화 성능을 향상 시키기 위한 방법을 배우도록 함.
+> * Methodology
+> <br> - Cutout처럼 데이터의 일부분을 무작위로 지우는 방식의 데이터 증강 기법. 
+> <br> - 임의의 크기의 직사각형 영역을 무작위로 선택하고 선택한 영역 내의 픽셀을 임의의 값으로 할당하거나 ImageNet의 mean 픽셀 값으로 할당함.
+> <p align="center">
+>   <br> Random Flipping, Random Cropping과의 비교 <br/>
+>   <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing5.png"  width="600"/>
+> </p>
+>
+> <p align="center">
+>  <br> Dropout과 비교 <br/>
+>  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing6.png"  width="600"/>
+> </p>
+>
+> <p align="center">
+>  <br> Fast RCNN과 비교 <br/>
+>  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing7.png"  width="600"/>
+> </p>
+
+
+
+> ![Examples of Random Erasing in image classification, person-re-id, object detection, and comparing with different augmentation methods](https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing1.png)
+> <br> - (a)Image Classification: 물체의 좌표를 모르기 때문에 전체 이미지에서 지움.
+> <br> - (b)Person Re-identification: 보행자 이미지에서 직사각형 영역을 무작위로 선택하고 지움.
+> <br> - (c)Object Detection:
+> <br> - Image-aware Random Erasing(IRE): 전체 이미지에서 지우는 영역을 선택함
+> <br> - Object-aware Random Erasing(ORE): 이미지 내의 물체의 bounding box 안에서 지우는 영역을 선택함
+> <br> - Image and object-aware Random Erasing(I+ORE): 전체 이미지와 각 물체의 bounding box 안에서 지우는 영역을 선택함
+> <br> - Random Cropping과 Random Erasing은 CNN의 판별 능력 향상을 위해 상호 보완적임.
+> * Experiment
+> <p align="center">
+>  <br> Classification 평가 <br/>
+>  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing2.png"  width="800"/>
+> </p>
+> <br> - Image Classification
+> <br> - ResNet-110 + CIFAR10: baseline과 비교하여 RE의 경우 0.49%의 성능 향상을 보임.
+> <br> - WRN-28-10 + CIFAR10: baseline과 비교하여 RE의 경우 0.72%의 성능 향상을 보임.
+> <br> - WRN-28-10 + CIFAR100: baseline과 비교하여 RE의 경우 0.76%의 성능 향상을 보임.
+> <br> - WRN-28-10 + Fashion-MNIST: baseline과 비교하여 RE의 경우 0.36%의 성능 향상을 보임.
+
+> <p align="center">
+>  <br> Detection 평가 <br/>
+>  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing3.png"  width="800"/>
+> </p>
+> <br> - Object Detection
+> <br> - Fast-RCNN + VOC07: baseline의 경우 69.1%, IRE의 경우 70.5% mAP, ORE의 경우 71.0% mAP, I+ORE의 경우 71.5% mAP를 보임.
+> <br> - Fast-RCNN + VOC07+12: baseline의 경우 74.8%, IRE의 경우 75.6% mAP, ORE의 경우 75.8% mAP, I+ORE의 경우 76.2% mAP를 보임.
+> <br> - ORE는 IRE보다 약간의 더 나은 성능을 보임.
+> <p align="center">
+>  <br> Person Re-identification 평가 <br/>
+>  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing4.png"  width="800"/>
+> </p>
+> <br> - Person Re-identification
+> <br> - ResNet-50 + Market-1501: IDE+RE의 경우 3.10% mAP, SVDNet+RE의 경우 2.67% mAP를 보임.
+> <br> - ResNet-50 + DukeMTMC-reID: IDE+RE의 경우 2.25% mAP, SVDNet+RE의 경우 2.49% mAP를 보임.
+> <br> - ResNet-50 + CUHK03: (L)TriNet+RE의 경우 8.28% mAP, (D)TriNet+RE의 경우 5.0% mAP를 보임.
+
+> * Take-home Message
+> <br> - 구현이 용이하고 적은 계산량이 요구되므로 활용 가능성이 높아 보임.
+> <br> - Random Erasing 기법에서 세 가지의 hyperparameter erasing probability _p_, the area ratio of erasing region, the aspect ratio range of erasing reigion 등의     학습이 성능에  데이터의 일부분을 가릴 때 0의 값 채우는 것과 임의의 값으로 채우는 것 중 어느 것이 더 효과적 일까?
+
 # Infrastructure
 
 ## ML Pipeline
