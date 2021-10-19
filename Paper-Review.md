@@ -157,28 +157,31 @@ https://github.com/etri-edgeai/etri-edgeai.github.io/blob/9e5c9d8396d21f84908469
 >  <br> Fast RCNN과 비교 <br/>
 >  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing7.png"  width="600"/>
 > </p>
+>
 > * Experiment
 > <br> - Image Classification 평가
 > <br> &nbsp;&nbsp;&nbsp;&nbsp; ResNet-110 + CIFAR10: baseline과 비교하여 RE의 경우 0.49%의 성능 향상을 보임.
 > <br> &nbsp;&nbsp;&nbsp;&nbsp; WRN-28-10 + CIFAR10: baseline과 비교하여 RE의 경우 0.72%의 성능 향상을 보임.
 > <br> &nbsp;&nbsp;&nbsp;&nbsp; WRN-28-10 + CIFAR100: baseline과 비교하여 RE의 경우 0.76%의 성능 향상을 보임.
 > <br> &nbsp;&nbsp;&nbsp;&nbsp; WRN-28-10 + Fashion-MNIST: baseline과 비교하여 RE의 경우 0.36%의 성능 향상을 보임.
+>
 > <p align="center">
 >  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing2.png"  width="800"/>
 > </p>
 >
-> <br> - Object Detection 평가
-> <br> &nbsp;&nbsp;&nbsp;&nbsp; Fast-RCNN + VOC07: baseline의 경우 69.1%, IRE의 경우 70.5% mAP, ORE의 경우 71.0% mAP, I+ORE의 경우 71.5% mAP를 보임.
-> <br> &nbsp;&nbsp;&nbsp;&nbsp; Fast-RCNN + VOC07+12: baseline의 경우 74.8%, IRE의 경우 75.6% mAP, ORE의 경우 75.8% mAP, I+ORE의 경우 76.2% mAP를 보임.
-> <br> &nbsp;&nbsp;&nbsp;&nbsp; ORE는 IRE보다 약간의 더 나은 성능을 보임.
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Object Detection 평가
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Fast-RCNN + VOC07: baseline의 경우 69.1%, IRE의 경우 70.5% mAP, ORE의 경우 71.0% mAP, I+ORE의 경우 71.5% mAP를 보임.
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Fast-RCNN + VOC07+12: baseline의 경우 74.8%, IRE의 경우 75.6% mAP, ORE의 경우 75.8% mAP, I+ORE의 경우 76.2% mAP를 보임.
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ORE는 IRE보다 약간의 더 나은 성능을 보임.
+>
 > <p align="center">
 >  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing3.png"  width="800"/>
 > </p>
 >
->  <br> - Person Re-identification 평가
-> <br> &nbsp;&nbsp;&nbsp;&nbsp; ResNet-50 + Market-1501: IDE+RE의 경우 3.10% mAP, SVDNet+RE의 경우 2.67% mAP를 보임.
-> <br> &nbsp;&nbsp;&nbsp;&nbsp; ResNet-50 + DukeMTMC-reID: IDE+RE의 경우 2.25% mAP, SVDNet+RE의 경우 2.49% mAP를 보임.
-> <br> &nbsp;&nbsp;&nbsp;&nbsp; ResNet-50 + CUHK03: (L)TriNet+RE의 경우 8.28% mAP, (D)TriNet+RE의 경우 5.0% mAP를 보임.
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Person Re-identification 평가
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ResNet-50 + Market-1501: IDE+RE의 경우 3.10% mAP, SVDNet+RE의 경우 2.67% mAP를 보임.
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ResNet-50 + DukeMTMC-reID: IDE+RE의 경우 2.25% mAP, SVDNet+RE의 경우 2.49% mAP를 보임.
+> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ResNet-50 + CUHK03: (L)TriNet+RE의 경우 8.28% mAP, (D)TriNet+RE의 경우 5.0% mAP를 보임.
 > <p align="center">
 >  <img src="https://github.com/etri-edgeai/etri-edgeai.github.io/blob/gh-pages/images/wiki/review/model_learning/data_augmentation_regularization/randomerasing4.png"  width="800"/>
 > </p>
