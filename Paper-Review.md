@@ -32,6 +32,28 @@ wefwefwef
 ### (2021.7) - "HANT: Hardware-Aware Network Transformation"
 
 
+### (2021.7, CVPR) Manifold Regularized Dynamic Network PruningYehui Tang, Yunhe Wang, Yixing Xu, Yiping Deng, Chao Xu, Dacheng Tao, Chang Xu
+> * Authors: Yehui Tang, Yunhe Wang, Yixing Xu, Yiping Deng, Chao Xu, Dacheng Tao, Chang Xu
+> * Motivation: Instance-level Dynamic Pruning을 위해 서브 네트워크에 대한 임베딩과 이미지 유사도를 고려하여 어려운 이미지엔 덜 pruning 시키고,
+쉬운 이미지엔 더 pruning 시키는 식의 방식을 구현
+> ![](https://user-images.githubusercontent.com/17784640/138200449-5afda67d-d690-4dd4-a28c-07c1936c249c.png)
+> * Methodology
+> <br> Overall Process
+> ![](https://user-images.githubusercontent.com/17784640/138200456-e184a70a-be9f-49c1-8065-81ea57ba9ba7.png)
+> <br> Sparsity-aware training loss
+> ![](https://user-images.githubusercontent.com/17784640/138200458-91f359c3-64f7-4652-acc1-2dc22b00a501.png)
+> <br> Sparsity-aware training loss with consideration of instance-level complexity
+> ![](https://user-images.githubusercontent.com/17784640/138200459-975df55f-c7fb-4b8d-9a15-e210d155cfda.png)
+> <br> Consistency between instance similarity and instance complexity
+> ![](https://user-images.githubusercontent.com/17784640/138200459-975df55f-c7fb-4b8d-9a15-e210d155cfda.png)
+> <br> Final loss is,
+> ![](https://user-images.githubusercontent.com/17784640/138200462-96c76b5c-052f-49c9-a209-b3c2ef1fe830.png)
+> * Experiment
+> <br> - 실험결과, 우수한 성능을 보임.
+> ![](https://user-images.githubusercontent.com/17784640/138200466-4443313c-6c05-4cd9-8738-4235da26ac7b.png)
+> * Take-home Message
+> <br> - 이미지에 대한 난이도 컨셉을 Early Exit에도 가져갈 수 있지 않을까?
+
 
 # Runtime & Inference
 
